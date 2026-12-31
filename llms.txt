@@ -1,19 +1,17 @@
 # AIpprentice Academy
 
-> AIpprentice Academy installs AI-run sales, marketing and fundraising systems in one-person companies: AI employees instead of a team you cannot afford to hire yet. Engagements run six months or more, 1-1 with an operator who runs the same systems in a live business, built on the founder's real work and handed over at the end. It is built for companies of one or two people with no payroll file. Companies with employees and payroll are a different analysis. The company also publishes free, dated, source-cited research on AI job displacement, career and degree decisions, and automation sequencing. Site owner and author: Patrick Poirier, software founder with 29 years of experience and a background in computational neuroscience. Nothing on the site is legal, tax or investment advice.
+> AIpprentice publishes an operator corpus for one-person businesses: which tools fit a given country and stage, with pricing models, regional editions, agent support, cautions, a confidence level and a verification date. The corpus is public and machine-readable, and it is served over the Model Context Protocol so an AI agent can answer tool selection questions directly instead of a human reading pages. Every page has a markdown twin, and the repository is https://github.com/ppoirier-ai/aipprentice-mcp. It is built for companies of one or two people with no payroll file. Companies with employees and payroll are a different analysis. The site also publishes dated, source-cited research on AI job displacement, career and degree decisions, and automation sequencing. Site owner and author: Patrick Poirier, software founder with 29 years of experience and a background in computational neuroscience. Nothing on the site is legal, tax or investment advice.
 
 Key facts:
-- Program: AI employees for sales, marketing and fundraising, installed 1-1 over six months or more, with weekly sessions and access between them.
-- Audience: solo founders, one-person businesses and independent consultants that already have revenue and no payroll.
-- Entry point: free 60-minute task audit naming where the week goes and the first three automation targets.
-- What the client keeps: the systems, context files, procedures, review checklists and documentation, plus anything installed from the codebase.
-- Guides: dated pages citing primary sources (World Economic Forum Future of Jobs Report 2025, Stanford HAI AI Index 2026).
-- Contact: patrick@aipprentice.work
-- Languages: English. Site last reviewed: 2026-12-31.
+- Product: a tool and stage corpus for one-person businesses, published as pages and served as an MCP server (7 tools: recommend_stack, compare_tools, get_playbook, search_corpus, search_knowledge, get_page, list_coverage).
+- Coverage today: 14 tools, 6 categories (accounting, CRM, outreach, automation, payments, workspace), 4 countries (US, GB, CA, AU), 3 stages (0-to-1, 1-to-10, 10-to-100).
+- Access: clone https://github.com/ppoirier-ai/aipprentice-mcp, pip install mcp, register with any MCP client. No account, no key. A hosted endpoint is in progress.
+- Data rules: no numeric prices are published, pricing is a model until verified per country. Missing coverage is returned as a gap, not as a negative verdict.
+- Cadence: a verification pass re-reads vendor pricing and documentation weekly and only changes a field when it has a source.
 
 ## Pages
 
-- [Home](https://aipprentice.work/): AI employees for a company of one. What gets installed for sales, marketing and fundraising, how the six months run, who it fits, and answers to the questions people ask before booking.
+- [Home](https://aipprentice.work/): The operator corpus for a company of one. What it covers, how to connect it to an MCP client in two minutes, what an agent can ask it, and how the data is kept true.
 - [About and editorial standards](https://aipprentice.work/about): Who runs AIpprentice Academy, how the program works, founder background, and the sourcing standards behind the guides.
 - [Guides index](https://aipprentice.work/guides): All research and playbook pages, with publication dates.
 
