@@ -121,7 +121,7 @@
             {
               "@type": "Question",
               "name": "How do I start?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Book a free 60-minute task audit. We map where your week actually goes, name the three tasks that should be automated first, and tell you plainly whether the apprenticeship fits. If it does not, we say so on the call." }
+              "acceptedAnswer": { "@type": "Answer", "text": "Connect your LLM to the corpus with two commands and ask it which tools fit your country and stage. If you would rather talk it through, book a 30-minute call with the operator and we will look at your actual stack together." }
             }
           ]
         }
@@ -145,7 +145,7 @@
             <div class="flex items-center gap-4 sm:gap-6 text-sm">
                 <a href="/guides" class="text-gray-300 hover:text-cyan-300 transition-colors">Guides</a>
                 <a href="/about" class="text-gray-300 hover:text-cyan-300 transition-colors">About</a>
-                <a href="#consultation" class="px-4 py-2 rounded-lg bg-gradient-to-r from-cyan-500 to-purple-600 font-semibold text-white glow">Free task audit</a>
+                <a href="#connect" class="px-4 py-2 rounded-lg bg-gradient-to-r from-cyan-500 to-purple-600 font-semibold text-white glow">Connect your LLM</a>
             </div>
         </nav>
     </header>
@@ -160,22 +160,69 @@
 
         <div class="max-w-6xl mx-auto text-center relative z-10" data-aos="fade-up">
             <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-                Your <span class="gradient-text">company of one</span>, staffed with AI
+                The operator corpus for a <span class="gradient-text">company of one</span>
             </h1>
             <h2 class="text-2xl md:text-4xl font-semibold mb-8 text-gray-300">
-                Sales, marketing and fundraising that run like a team you could not afford to hire
+                Your LLM does the reading. The corpus does the thinking.
             </h2>
             <p class="text-xl md:text-2xl mb-12 text-gray-400 max-w-4xl mx-auto leading-relaxed">
-                No payroll, no agency retainer, no course library. Six months with the operator who runs these systems in a live business, on your work, and you keep what we build.
+                Which tools actually fit a one-person business, in your country, at your stage: pricing models, regional editions, agent support and the traps, verified and dated. Connect Claude, Cursor or Codex and ask directly instead of reading ten tabs.
             </p>
 
             <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
-                <a href="#consultation" class="px-8 py-4 bg-gradient-to-r from-cyan-500 to-purple-600 text-white font-bold text-lg rounded-lg glow glow-hover transform transition-all duration-300">
-                    Book your free task audit
+                <a href="#connect" class="px-8 py-4 bg-gradient-to-r from-cyan-500 to-purple-600 text-white font-bold text-lg rounded-lg glow glow-hover transform transition-all duration-300">
+                    Connect your LLM
                 </a>
-                <a href="#stack" class="px-8 py-4 glass text-white font-semibold text-lg rounded-lg border border-cyan-500/30 hover:border-cyan-500/60 transition-all duration-300">
-                    See what you install
+                <a href="/stack" class="px-8 py-4 glass text-white font-semibold text-lg rounded-lg border border-cyan-500/30 hover:border-cyan-500/60 transition-all duration-300">
+                    Read the stack guides
                 </a>
+            </div>
+
+            <div class="max-w-4xl mx-auto mb-12 text-left" id="connect">
+                <div class="glass-strong rounded-2xl p-6 md:p-8 border border-cyan-500/30">
+                    <div class="flex flex-wrap items-center gap-3 mb-4">
+                        <span class="text-xs font-semibold uppercase tracking-widest text-cyan-300">Connect your LLM</span>
+                        <span class="text-xs text-gray-500">No reading required</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">Three things and you are connected</h3>
+                    <div class="grid md:grid-cols-3 gap-4 mb-5 text-sm text-gray-300">
+                        <div class="glass rounded-lg p-4">
+                            <p class="text-white font-semibold mb-1">1. An MCP client</p>
+                            <p>Claude Desktop, Claude Code, Cursor or Codex. Any client that speaks MCP works.</p>
+                        </div>
+                        <div class="glass rounded-lg p-4">
+                            <p class="text-white font-semibold mb-1">2. Python 3.10 or newer</p>
+                            <p>One Python file, one dependency. No account, no API key, no signup.</p>
+                        </div>
+                        <div class="glass rounded-lg p-4">
+                            <p class="text-white font-semibold mb-1">3. Two minutes</p>
+                            <p>Clone the corpus, register it with your client, restart the client.</p>
+                        </div>
+                    </div>
+                    <pre class="bg-black/50 rounded-lg p-4 text-xs md:text-sm overflow-x-auto mb-3" style="text-align:left"><code>git clone https://github.com/ppoirier-ai/aipprentice-mcp
+pip install mcp
+claude mcp add aipprentice -- python3 ~/aipprentice-mcp/server.py</code></pre>
+                    <p class="text-xs text-gray-500 mb-4">A hosted endpoint with no install is in progress. Until then these commands are the entire setup.</p>
+                    <p class="text-sm text-gray-300 mb-4">Then ask your agent: <em class="text-cyan-300">"What stack should I run for consulting in the UK at stage 1-to-10?"</em></p>
+                    <div class="flex flex-wrap gap-2 mb-4 text-xs">
+                        <span class="px-2 py-1 rounded bg-white/5 text-gray-300">recommend_stack</span>
+                        <span class="px-2 py-1 rounded bg-white/5 text-gray-300">compare_tools</span>
+                        <span class="px-2 py-1 rounded bg-white/5 text-gray-300">get_playbook</span>
+                        <span class="px-2 py-1 rounded bg-white/5 text-gray-300">search_knowledge</span>
+                        <span class="px-2 py-1 rounded bg-white/5 text-gray-300">get_page</span>
+                    </div>
+                    <details class="text-sm text-gray-300">
+                        <summary class="cursor-pointer text-cyan-300">Use the Claude Desktop config file instead</summary>
+                        <pre class="bg-black/50 rounded-lg p-4 text-xs overflow-x-auto mt-3"><code>{
+  "mcpServers": {
+    "aipprentice": {
+      "command": "python3",
+      "args": ["/Users/you/aipprentice-mcp/server.py"]
+    }
+  }
+}</code></pre>
+                    </details>
+                </div>
             </div>
 
             <div class="flex flex-wrap justify-center gap-8 text-sm text-gray-400">
@@ -455,7 +502,7 @@
                 </article>
                 <article class="glass-strong rounded-xl p-6">
                     <h3 class="text-xl font-bold text-white mb-2">How do I start?</h3>
-                    <p class="text-gray-300 leading-relaxed">Book a free 60-minute task audit. We map where your week actually goes, name the three tasks that should be automated first, and tell you plainly whether the apprenticeship fits. If it does not, we say so on the call.</p>
+                    <p class="text-gray-300 leading-relaxed">Connect your LLM to the corpus with two commands and ask it which tools fit your country and stage. If you would rather talk it through, book a 30-minute call with the operator and we will look at your actual stack together.</p>
                 </article>
             </div>
             <p class="text-center mt-10 text-gray-400">Want the research first? Start with <a href="/guides/future-proof-your-career-ai" class="text-cyan-300 underline underline-offset-2">the 90-day automation plan</a> or <a href="/guides/is-a-computer-science-degree-worth-it" class="text-cyan-300 underline underline-offset-2">whether a degree is still worth it</a>.</p>
@@ -466,8 +513,8 @@
     <section id="consultation" class="py-20 px-4">
         <div class="max-w-4xl mx-auto">
             <div class="text-center mb-12" data-aos="fade-up">
-                <h2 class="text-4xl md:text-5xl font-bold mb-4">Book your <span class="gradient-text">free task audit</span></h2>
-                <p class="text-xl text-gray-400 mb-2">No hard sell. Sixty minutes on your actual week.</p>
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Talk it through with the <span class="gradient-text">operator</span></h2>
+                <p class="text-xl text-gray-400 mb-2">No hard sell. Thirty minutes on your actual stack.</p>
             </div>
             <div class="grid md:grid-cols-3 gap-6 mb-12">
                 <div class="glass rounded-xl p-6 text-center" data-aos="fade-up" data-aos-delay="100">

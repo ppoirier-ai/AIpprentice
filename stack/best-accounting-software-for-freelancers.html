@@ -130,7 +130,7 @@
                 <a href="/stack" class="text-cyan-300">Stack</a>
                 <a href="/guides" class="text-gray-300 hover:text-cyan-300 transition-colors">Guides</a>
                 <a href="/about" class="text-gray-300 hover:text-cyan-300 transition-colors">About</a>
-                <a href="/#consultation" class="px-4 py-2 rounded-lg bg-gradient-to-r from-cyan-500 to-purple-600 font-semibold text-white">Free task audit</a>
+                <a href="/#connect" class="px-4 py-2 rounded-lg bg-gradient-to-r from-cyan-500 to-purple-600 font-semibold text-white">Connect your LLM</a>
             </div>
         </nav>
     </header>
@@ -142,11 +142,24 @@
                 <span>Best accounting software for freelancers, by country</span>
             </nav>
             <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-4">Best accounting software for freelancers, by country</h1>
-            <p class="text-sm text-gray-400 mb-8">Targets the query "best accounting software for freelancers". Reviewed 2026-12-31. Editorial guidance, not sponsored placement. <a href="best-accounting-software-for-freelancers.md" class="text-cyan-300 underline underline-offset-2">Machine-readable version</a>.</p>
+            <p class="text-sm text-gray-400 mb-8">By Patrick Poirier, reviewed 2026-12-31. Every tool entry links its own source. Guidance is editorial, never paid placement. <a href="best-accounting-software-for-freelancers.md" class="text-cyan-300 underline underline-offset-2">Machine-readable version</a>.</p>
             <div class="answer-capsule mb-10">
                 <h2 class="text-xl font-bold text-white mb-2">The short answer</h2>
                 <p class="text-gray-200 leading-relaxed">The software matters less than the accountant who reads the file. Pick the tool your bookkeeper already uses, and only then compare features. In the US that is usually QuickBooks Online, in the UK and Australia usually Xero, and for a first year with almost no revenue a free tier is the rational choice rather than a compromise.</p>
             </div>
+            <section class="glass-strong rounded-2xl p-6 md:p-8 border border-cyan-500/30 mb-12" id="connect">
+                <div class="flex flex-wrap items-center gap-3 mb-3">
+                    <span class="text-xs font-semibold uppercase tracking-widest text-cyan-300">Connect your LLM</span>
+                    <span class="text-xs text-gray-500">Skip the reading, ask your agent</span>
+                </div>
+                <h2 class="text-2xl font-bold text-white mb-3">This page is also a tool your agent can call</h2>
+                <p class="text-gray-300 text-sm mb-4">Every fact here lives in a corpus served over MCP. You need an MCP client (Claude Desktop, Claude Code, Cursor or Codex), Python 3.10 or newer, and two commands. No account and no key.</p>
+                <pre class="bg-black/50 rounded-lg p-4 text-xs overflow-x-auto mb-3"><code>git clone https://github.com/ppoirier-ai/aipprentice-mcp
+pip install mcp
+claude mcp add aipprentice -- python3 ~/aipprentice-mcp/server.py</code></pre>
+                <p class="text-xs text-gray-500 mb-3">A hosted endpoint with no install is in progress. Until then this is the whole setup, about two minutes.</p>
+                <p class="text-sm text-gray-300">Then ask: <em class="text-cyan-300">"Which tool fits accounting for my country and stage?"</em></p>
+            </section>
             <div class="grid md:grid-cols-2 gap-6 mb-12">
                 <article class="glass-strong rounded-xl p-6">
                     <div class="flex flex-wrap items-baseline gap-3 mb-2">
@@ -263,9 +276,9 @@
                 </div>
             </section>
             <section class="answer-capsule mt-10">
-                <h2 class="text-2xl font-bold text-white mb-2">Not sure which applies to you?</h2>
-                <p class="text-gray-200 leading-relaxed mb-4">Book a free 60-minute task audit. We map where your week goes, name the three things to fix first, and tell you whether the apprenticeship fits.</p>
-                <a class="btn-primary glow glow-hover" href="/#consultation">Book a free task audit</a>
+                <h2 class="text-2xl font-bold text-white mb-2">Wrong country, or a tool we have not covered?</h2>
+                <p class="text-gray-200 leading-relaxed mb-4">The corpus is re-verified every week and corrections are welcome. If your case is not covered, ask your connected agent first, then book a 30-minute call with the operator.</p>
+                <a class="btn-primary glow glow-hover" href="/#consultation">Book a 30-minute call</a>
             </section>
         </article>
     </main>
