@@ -1,18 +1,19 @@
 # AIpprentice Academy
 
-> AIpprentice Academy runs 1-1 AI apprenticeship mentoring for professionals who intend to stay valuable as AI reshapes their work. Engagements are multi-month (six months or more), built around the apprentice's real tasks rather than a fixed curriculum, and delivered by practitioners who ship with AI daily. The company also publishes free, dated, source-cited research on AI job displacement, career future-proofing and how apprenticeship formats compare. Site owner and author: Patrick Poirier, software founder with 29 years of experience and a background in computational neuroscience. Nothing on the site is legal, tax or investment advice.
+> AIpprentice Academy installs AI-run sales, marketing and fundraising systems in one-person companies: AI employees instead of a team you cannot afford to hire yet. Engagements run six months or more, 1-1 with an operator who runs the same systems in a live business, built on the founder's real work and handed over at the end. It is built for companies of one or two people with no payroll file. Companies with employees and payroll are a different analysis. The company also publishes free, dated, source-cited research on AI job displacement, career and degree decisions, and automation sequencing. Site owner and author: Patrick Poirier, software founder with 29 years of experience and a background in computational neuroscience. Nothing on the site is legal, tax or investment advice.
 
 Key facts:
-- Program: 1-1 AI apprenticeship mentoring, multi-month, scheduled sessions plus business-hours access to a mentor.
-- Audience: professionals earning $100K or more, executives, founders, investors, senior specialists.
-- Entry point: free 60-minute strategy session producing an AGI scenario review and written roadmap.
+- Program: AI employees for sales, marketing and fundraising, installed 1-1 over six months or more, with weekly sessions and access between them.
+- Audience: solo founders, one-person businesses and independent consultants that already have revenue and no payroll.
+- Entry point: free 60-minute task audit naming where the week goes and the first three automation targets.
+- What the client keeps: the systems, context files, procedures, review checklists and documentation, plus anything installed from the codebase.
 - Guides: dated pages citing primary sources (World Economic Forum Future of Jobs Report 2025, Stanford HAI AI Index 2026).
 - Contact: patrick@aipprentice.work
 - Languages: English. Site last reviewed: 2026-12-31.
 
 ## Pages
 
-- [Home](https://aipprentice.work/): What an AI apprenticeship is, who the program is for, what the engagement includes, and answers to the questions people ask before booking.
+- [Home](https://aipprentice.work/): AI employees for a company of one. What gets installed for sales, marketing and fundraising, how the six months run, who it fits, and answers to the questions people ask before booking.
 - [About and editorial standards](https://aipprentice.work/about): Who runs AIpprentice Academy, how the program works, founder background, and the sourcing standards behind the guides.
 - [Guides index](https://aipprentice.work/guides): All research and playbook pages, with publication dates.
 
