@@ -35,3 +35,15 @@ Key facts:
 
 - [Full text of the site](https://aipprentice.work/llms-full.txt): plain-text version of the guides for indexing.
 - [Privacy policy](https://aipprentice.work/privacy), [Terms of use](https://aipprentice.work/terms)
+
+<!-- generated:stack:begin -->
+
+## Tool and stack guides (generated from the corpus)
+
+- [Best accounting software for freelancers, by country](https://aipprentice.work/stack/best-accounting-software-for-freelancers): Which accounting software a freelancer should pick in the US, UK, Canada or Australia, and why the answer changes by country. Verified dates, real cautions, no invented prices. Machine-readable: https://aipprentice.work/stack/best-accounting-software-for-freelancers.md
+- [Best CRM for a one-person business](https://aipprentice.work/stack/best-crm-for-one-person-business): A CRM for one person is not a smaller enterprise CRM. What a solo operator actually needs, the three options worth considering, and the trap in free tiers. Machine-readable: https://aipprentice.work/stack/best-crm-for-one-person-business.md
+- [The one-person company stack, by stage](https://aipprentice.work/stack/one-person-company-stack): What a company of one actually needs at 0 to 1, 1 to 10 and 10 to 100: which categories to fill, which to skip, and what breaks at each stage. Machine-readable: https://aipprentice.work/stack/one-person-company-stack.md
+
+- All stack guides: https://aipprentice.work/stack
+
+<!-- generated:stack:end -->
