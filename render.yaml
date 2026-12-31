@@ -1,7 +1,0 @@
-services:
-  - type: web
-    name: aipprentice-academy
-    env: static
-    buildCommand: ""
-    staticPublishPath: .
-    pullRequestPreviewsEnabled: false

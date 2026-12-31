@@ -45,3 +45,13 @@ Key facts:
 - All stack guides: https://aipprentice.work/stack
 
 <!-- generated:stack:end -->
+
+<!-- generated:guides:begin -->
+
+## Process guides (generated from guides.json)
+
+- [Outbound for high-ticket consulting](https://aipprentice.work/guides/outbound-high-ticket-consulting): A repeatable weekly motion that produces two to four qualified conversations a week from a named list. Pipeline: High-ticket consulting, 5,000 to 20,000 per project, no inbound yet. 7 steps with artifacts and stop conditions, plus a paid / open-source / build-your-own comparison for each need. Machine-readable: https://aipprentice.work/guides/outbound-high-ticket-consulting.md
+- [Content-led demand for a niche service](https://aipprentice.work/guides/content-led-demand-niche-service): A small set of decision pages that rank, get cited by assistants, and convert into conversations. Pipeline: Inbound, long consideration, 1,000 to 5,000 per engagement or a low-priced product. 6 steps with artifacts and stop conditions, plus a paid / open-source / build-your-own comparison for each need. Machine-readable: https://aipprentice.work/guides/content-led-demand-niche-service.md
+- [Ship a paid MVP as one person](https://aipprentice.work/guides/ship-a-paid-mvp-solo): A live product that takes money, with a kill date and a minimum viable feature set. Pipeline: A paid product, self-serve or light-touch sales, built and operated by one person. 7 steps with artifacts and stop conditions, plus a paid / open-source / build-your-own comparison for each need. Machine-readable: https://aipprentice.work/guides/ship-a-paid-mvp-solo.md
+
+<!-- generated:guides:end -->
