@@ -11,7 +11,7 @@ Key facts:
 
 ## Pages
 
-- [Home](https://aipprentice.work/): The solopreneur toolkit: everything you need to run a one-person business. What it covers, how to connect it to an MCP client in two minutes, what an agent can ask it, and how the data is kept true.
+- [Home](https://aipprentice.work/): Solopreneur automation tools and playbooks for a one-person business. What it covers, how to connect it to an MCP client in two minutes, what an agent can ask it, and how the data is kept true.
 - [About and editorial standards](https://aipprentice.work/about): Who runs AIpprentice Academy, how the program works, founder background, and the sourcing standards behind the guides.
 - [Guides index](https://aipprentice.work/guides): All research and playbook pages, with publication dates.
 
