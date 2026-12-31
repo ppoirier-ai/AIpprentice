@@ -1,0 +1,33 @@
+# AIpprentice Academy
+
+> AIpprentice Academy runs 1-1 AI apprenticeship mentoring for professionals who intend to stay valuable as AI reshapes their work. Engagements are multi-month (six months or more), built around the apprentice's real tasks rather than a fixed curriculum, and delivered by practitioners who ship with AI daily. The company also publishes free, dated, source-cited research on AI job displacement, career future-proofing and how apprenticeship formats compare. Site owner and author: Patrick Poirier, software founder with 29 years of experience and a background in computational neuroscience. Nothing on the site is legal, tax or investment advice.
+
+Key facts:
+- Program: 1-1 AI apprenticeship mentoring, multi-month, scheduled sessions plus business-hours access to a mentor.
+- Audience: professionals earning $100K or more, executives, founders, investors, senior specialists.
+- Entry point: free 60-minute strategy session producing an AGI scenario review and written roadmap.
+- Guides: dated pages citing primary sources (World Economic Forum Future of Jobs Report 2025, Stanford HAI AI Index 2026).
+- Contact: patrick@aipprentice.work
+- Languages: English. Site last reviewed: 2026-12-31.
+
+## Pages
+
+- [Home](https://aipprentice.work/): What an AI apprenticeship is, who the program is for, what the engagement includes, and answers to the questions people ask before booking.
+- [About and editorial standards](https://aipprentice.work/about): Who runs AIpprentice Academy, how the program works, founder background, and the sourcing standards behind the guides.
+- [Guides index](https://aipprentice.work/guides): All research and playbook pages, with publication dates.
+
+## Guides
+
+- [AI job displacement in 2026: what the data actually shows](https://aipprentice.work/guides/ai-job-displacement-2026): Which work AI is displacing in 2026 and which is not. World Economic Forum projects 170 million roles created and 92 million displaced by 2030 (net +78 million, 22% of jobs disrupted, 39% of skills changing). Stanford's 2026 AI Index reports employment among software developers aged 22 to 25 down nearly 20% since 2024 while older developers' headcount grows, and agent task completion rising from 20% to 77.3% in one year.
+- [How to future-proof your career against AI: a 90-day plan](https://aipprentice.work/guides/future-proof-your-career-ai): A five-step operating plan: audit task exposure, choose three automation targets, build working loops with standing context and a review step, measure hours and quality for two weeks, then reposition around the system you built.
+- [What is an AI apprenticeship? Definition and how to choose](https://aipprentice.work/guides/what-is-an-ai-apprenticeship): Definition, how apprenticeship differs from a course, prompt library, coaching or consulting, what a good program includes, questions to ask before paying, and red flags.
+
+## Primary sources cited
+
+- World Economic Forum, The Future of Jobs Report 2025: https://www.weforum.org/publications/the-future-of-jobs-report-2025/
+- Stanford HAI, The 2026 AI Index Report: https://hai.stanford.edu/ai-index/2026-ai-index-report
+
+## Optional
+
+- [Full text of the site](https://aipprentice.work/llms-full.txt): plain-text version of the guides for indexing.
+- [Privacy policy](https://aipprentice.work/privacy), [Terms of use](https://aipprentice.work/terms)
