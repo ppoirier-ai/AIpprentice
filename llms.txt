@@ -22,10 +22,13 @@ Key facts:
 - [How to future-proof your career against AI: a 90-day plan](https://aipprentice.work/guides/future-proof-your-career-ai): A five-step operating plan: audit task exposure, choose three automation targets, build working loops with standing context and a review step, measure hours and quality for two weeks, then reposition around the system you built.
 - [What is an AI apprenticeship? Definition and how to choose](https://aipprentice.work/guides/what-is-an-ai-apprenticeship): Definition, how apprenticeship differs from a course, prompt library, coaching or consulting, what a good program includes, questions to ask before paying, and red flags.
 
+- [Is a computer science degree worth it in the AI era?](https://aipprentice.work/guides/is-a-computer-science-degree-worth-it): What a degree costs after aid (net, not sticker), the 2026 entry-level squeeze, what the credential buys and does not, and a five-question decision framework.
+
 ## Primary sources cited
 
 - World Economic Forum, The Future of Jobs Report 2025: https://www.weforum.org/publications/the-future-of-jobs-report-2025/
 - Stanford HAI, The 2026 AI Index Report: https://hai.stanford.edu/ai-index/2026-ai-index-report
+- College Board, Trends in College Pricing 2026: https://research.collegeboard.org/trends/college-pricing/highlights
 
 ## Optional
 
