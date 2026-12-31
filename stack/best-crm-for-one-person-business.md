@@ -19,7 +19,7 @@ A one-person business needs a place where every conversation lives and a next ac
 - Best for: Founders who want one system for contacts, email and a website before revenue
 - Pricing model: free tier then seat and contact-based tiers
 - Free tier: yes | Self-host: no
-- Agent access: Community MCP
+- Agent access: Official MCP
 - Cautions: The free tier is a funnel into expensive tiers; costs jump sharply once contacts or seats grow.
 - Stages: 0-to-1, 1-to-10
 - Last verified: 2026-12-31
@@ -29,7 +29,7 @@ A one-person business needs a place where every conversation lives and a next ac
 - Best for: Founders who live in a pipeline view and want sales discipline rather than a marketing suite
 - Pricing model: subscription per seat, tiered
 - Free tier: no | Self-host: no
-- Agent access: Community MCP
+- Agent access: Official MCP
 - Cautions: Marketing and content tooling is bolted on; pair it with a separate sender.
 - Stages: 1-to-10, 10-to-100
 - Last verified: 2026-12-31
@@ -50,4 +50,4 @@ Free tiers are a funnel into per-seat and per-contact pricing. Costs jump once c
 
 **Should the CRM connect to my AI agent?**
 
-Yes, where it can. A CRM that exposes its data to an agent lets you ask what is stale and what to send next without opening the app. In our corpus most CRM entries have only community MCP servers, so expect to wire it yourself.
+Yes. Every CRM in our corpus now exposes an MCP server, and HubSpot and Pipedrive publish official ones, so an agent can ask what is stale and draft the next step without you opening the app. Check the permissions scope before you connect: an agent with write access can also delete.

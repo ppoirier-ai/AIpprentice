@@ -19,7 +19,7 @@ A solo business does not need a suite, it needs one tool per decision it makes r
 - Best for: Service businesses that need an accountant-friendly file and bank feeds
 - Pricing model: subscription, tiered by company size and region
 - Free tier: no | Self-host: no
-- Agent access: No known MCP
+- Agent access: Official MCP
 - Cautions: Regional editions differ in features and tax handling; the US product is not the UK product. Accountant familiarity is the real moat, so switching later is expensive.
 - Stages: 0-to-1, 1-to-10, 10-to-100
 - Last verified: 2026-12-31
@@ -29,7 +29,7 @@ A solo business does not need a suite, it needs one tool per decision it makes r
 - Best for: Service businesses whose bookkeeper already lives in Xero
 - Pricing model: subscription, tiered by region
 - Free tier: no | Self-host: no
-- Agent access: No known MCP
+- Agent access: Official MCP
 - Cautions: US feature depth trails QuickBooks for US-specific tax and payroll workflows.
 - Stages: 0-to-1, 1-to-10, 10-to-100
 - Last verified: 2026-12-31
@@ -39,7 +39,7 @@ A solo business does not need a suite, it needs one tool per decision it makes r
 - Best for: Solo service providers who invoice by the hour and want invoicing and expenses together
 - Pricing model: subscription, tiered by billable clients
 - Free tier: no | Self-host: no
-- Agent access: No known MCP
+- Agent access: Community MCP
 - Cautions: Weaker double-entry depth than QuickBooks or Xero; plan to migrate if you hire or need a real balance sheet.
 - Stages: 0-to-1, 1-to-10
 - Last verified: 2026-12-31
@@ -49,7 +49,7 @@ A solo business does not need a suite, it needs one tool per decision it makes r
 - Best for: Pre-revenue and very early one-person businesses in North America
 - Pricing model: free core accounting, paid payments and payroll
 - Free tier: yes | Self-host: no
-- Agent access: No known MCP
+- Agent access: Community MCP
 - Cautions: Limited country coverage and thin support; the free tier monetizes through payment processing.
 - Stages: 0-to-1
 - Last verified: 2026-12-31
@@ -59,7 +59,7 @@ A solo business does not need a suite, it needs one tool per decision it makes r
 - Best for: Founders who want one system for contacts, email and a website before revenue
 - Pricing model: free tier then seat and contact-based tiers
 - Free tier: yes | Self-host: no
-- Agent access: Community MCP
+- Agent access: Official MCP
 - Cautions: The free tier is a funnel into expensive tiers; costs jump sharply once contacts or seats grow.
 - Stages: 0-to-1, 1-to-10
 - Last verified: 2026-12-31
@@ -69,7 +69,7 @@ A solo business does not need a suite, it needs one tool per decision it makes r
 - Best for: Founders who live in a pipeline view and want sales discipline rather than a marketing suite
 - Pricing model: subscription per seat, tiered
 - Free tier: no | Self-host: no
-- Agent access: Community MCP
+- Agent access: Official MCP
 - Cautions: Marketing and content tooling is bolted on; pair it with a separate sender.
 - Stages: 1-to-10, 10-to-100
 - Last verified: 2026-12-31
@@ -79,7 +79,7 @@ A solo business does not need a suite, it needs one tool per decision it makes r
 - Best for: Cold outbound at low volume with inbox rotation
 - Pricing model: subscription, usage-limited by sending volume
 - Free tier: no | Self-host: no
-- Agent access: No known MCP
+- Agent access: Official MCP
 - Cautions: Deliverability is the constraint, not the software. Warm the domain first; volume without warmup burns the domain.
 - Stages: 1-to-10, 10-to-100
 - Last verified: 2026-12-31
@@ -89,7 +89,7 @@ A solo business does not need a suite, it needs one tool per decision it makes r
 - Best for: Agencies and founders running multiple sending domains with per-client separation
 - Pricing model: subscription, usage-limited by sending volume
 - Free tier: no | Self-host: no
-- Agent access: No known MCP
+- Agent access: Official MCP
 - Cautions: More configuration than Instantly; the multi-account features matter only past a few thousand sends a month.
 - Stages: 1-to-10, 10-to-100
 - Last verified: 2026-12-31
@@ -99,7 +99,7 @@ A solo business does not need a suite, it needs one tool per decision it makes r
 - Best for: Founders who want to own the automation and keep it cheap at low volume
 - Pricing model: open source self-hosted, or cloud subscription
 - Free tier: yes | Self-host: yes
-- Agent access: Community MCP
+- Agent access: Official MCP
 - Cautions: Self-hosting means you maintain a server and your own backups. Not free in time.
 - Stages: 1-to-10, 10-to-100
 - Last verified: 2026-12-31
@@ -109,7 +109,7 @@ A solo business does not need a suite, it needs one tool per decision it makes r
 - Best for: Visual scenario building without maintaining infrastructure
 - Pricing model: subscription, usage-limited by operations
 - Free tier: yes | Self-host: no
-- Agent access: No known MCP
+- Agent access: Official MCP
 - Cautions: Per-operation pricing punishes polling loops and high-frequency checks.
 - Stages: 1-to-10, 10-to-100
 - Last verified: 2026-12-31
@@ -170,4 +170,4 @@ Delivery. It eats the hours that sales and marketing need, and the founder becom
 
 **Do these tools work with an AI agent or MCP?**
 
-Some do. In our corpus, payments and workspace tools have known MCP servers, automation tools have community ones, and most accounting and outreach tools have none yet. That gap is itself a decision input: a tool with no agent interface will always require a human in the loop.
+Most do, and the gap is closing fast. As of the December 2026 verification pass, twelve of the fourteen tools in our corpus expose an MCP server and most of those are official: Xero, QuickBooks, HubSpot, Pipedrive, Instantly, Smartlead, Make and n8n. FreshBooks, Wave and Zapier rely on community or third-party servers, and Wise Business has none we could verify. Re-check before you buy, because this changed inside one year.

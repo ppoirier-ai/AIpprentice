@@ -19,7 +19,7 @@ The software matters less than the accountant who reads the file. Pick the tool 
 - Best for: Service businesses that need an accountant-friendly file and bank feeds
 - Pricing model: subscription, tiered by company size and region
 - Free tier: no | Self-host: no
-- Agent access: No known MCP
+- Agent access: Official MCP
 - Cautions: Regional editions differ in features and tax handling; the US product is not the UK product. Accountant familiarity is the real moat, so switching later is expensive.
 - Stages: 0-to-1, 1-to-10, 10-to-100
 - Last verified: 2026-12-31
@@ -29,7 +29,7 @@ The software matters less than the accountant who reads the file. Pick the tool 
 - Best for: Service businesses whose bookkeeper already lives in Xero
 - Pricing model: subscription, tiered by region
 - Free tier: no | Self-host: no
-- Agent access: No known MCP
+- Agent access: Official MCP
 - Cautions: US feature depth trails QuickBooks for US-specific tax and payroll workflows.
 - Stages: 0-to-1, 1-to-10, 10-to-100
 - Last verified: 2026-12-31
@@ -39,7 +39,7 @@ The software matters less than the accountant who reads the file. Pick the tool 
 - Best for: Solo service providers who invoice by the hour and want invoicing and expenses together
 - Pricing model: subscription, tiered by billable clients
 - Free tier: no | Self-host: no
-- Agent access: No known MCP
+- Agent access: Community MCP
 - Cautions: Weaker double-entry depth than QuickBooks or Xero; plan to migrate if you hire or need a real balance sheet.
 - Stages: 0-to-1, 1-to-10
 - Last verified: 2026-12-31
@@ -49,7 +49,7 @@ The software matters less than the accountant who reads the file. Pick the tool 
 - Best for: Pre-revenue and very early one-person businesses in North America
 - Pricing model: free core accounting, paid payments and payroll
 - Free tier: yes | Self-host: no
-- Agent access: No known MCP
+- Agent access: Community MCP
 - Cautions: Limited country coverage and thin support; the free tier monetizes through payment processing.
 - Stages: 0-to-1
 - Last verified: 2026-12-31
